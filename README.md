@@ -1,4 +1,4 @@
-# miss-you-grandpa
+# stt-for-gramps
 A speech-to-text app I made for my grandfather to help him in his battle with cancer.
 
 A lightweight, accessible Speech-to-Text application featuring a high-vis GUI. Originally built to help my grandfather easily dictate and read text on screen. 
